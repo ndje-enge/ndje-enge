@@ -84,9 +84,6 @@ Currently working on multi-agent systems, survival analysis, and data engineerin
 
 **[TransConnect Application](https://github.com/ndje-enge/TransConnect-Application)** - TransConnect is a console application for managing a transportation company developed in C#. The system allows you to manage clients, employees, vehicles, orders, and the company's organizational chart. The project implements **Dijkstra's algorithm** to calculate the shortest path between two cities.
 
-### 💻 Systems Programming
-
-**[SensorMonitor (C++)](https://github.com/ndje-enge/SensorMonitor-CPP)** — Sensor simulation system in C++ using object-oriented programming. Implements Template Method design pattern with abstract classes, inheritance, and polymorphism. Temperature and pressure sensors with extensible architecture for embedded environments.
 
 ---
 
