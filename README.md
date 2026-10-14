@@ -44,7 +44,7 @@ Currently working on multi-agent systems, survival analysis, and data engineerin
 
 **[AWS Bankruptcy Prediction](https://github.com/ndje-enge/AWS-Bankruptcy-prediction)** — MLPClassifier model for predicting bankruptcy of Taiwanese companies (95 financial features). Deployed on AWS SageMaker with REST API (Lambda + API Gateway). ROC-AUC: 0.92, Accuracy: 0.93. Complete ML lifecycle management (SMOTE-Tomek, SelectKBest, early stopping).
 
-**[Demand Forecasting](https://github.com/ndje-enge/Demand-forcasting)** — Time series forecasting model for predicting product demand using advanced statistical and machine learning techniques. Implements ARIMA, Prophet, and LSTM models for accurate demand predictions.
+**[Demand Forecasting](https://github.com/ndje-enge/Demand-forcasting)** — Time series forecasting model for predicting product demand using advanced statistical and machine learning techniques.
 
 **[Body Fat Prediction Analysis Project](https://github.com/ndje-enge/Body-Fat-Prediction)** - This project consists of a comprehensive analysis and prediction of body fat percentage from anthropometric measurements. The objective is to develop machine learning models capable of accurately predicting an individual's body fat percentage based on simple body measurements.
 
