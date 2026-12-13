@@ -1,4 +1,4 @@
-Hi! 👋 I'm **Enge NOUADJE**
+Hi! I'm **Enge NOUADJE**
 
 ## About Me
 
