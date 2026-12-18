@@ -127,24 +127,9 @@ Currently working on multi-agent systems, survival analysis, and data engineerin
 
 ---
 
-## Areas of Expertise
-
-- **Multi-Agent Systems**: CrewAI architecture, intelligent orchestration, specialized agents, RAG systems
-- **Machine Learning**: Survival analysis, classification, regression, time series forecasting, advanced feature engineering
-- **Deep Learning**: Computer vision (CNN-LSTM), NLP (transformers, NER), model fine-tuning
-- **MLOps**: AWS SageMaker, Lambda, API Gateway, model deployment, monitoring, complete CI/CD
-- **Cloud Native**: Kubernetes, GKE, microservices architecture, Ingress, container orchestration, scalability
-- **Data Engineering**: ETL pipelines, feature stores, data warehousing, OLAP, analytical databases
-- **Business Intelligence**: Interactive dashboards, data visualization, statistical analysis
-- **AI Explainability**: SHAP, model interpretation, feature importance analysis
-- **Data Science**: Geospatial analysis, demand forecasting, statistical modeling, clustering
-
----
-
 ## Currently Exploring
 
-- Advanced RAG architectures with multi-modal data
-- LLM fine-tuning and prompt engineering techniques
+- Data Scientist / Quant Developer at Societe Generale building and implementing AI/ML pipelines for finance purposes
 
 ---
 
