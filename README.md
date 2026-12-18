@@ -6,8 +6,6 @@ Hi! I'm **Enge NOUADJE**
 
 I specialize in building end-to-end AI solutions, from exploratory data analysis to production-ready deployments on cloud platforms.
 
-Currently working on multi-agent systems, survival analysis, and data engineering.
-
 ## Connect With Me
 
 <div align="center">
